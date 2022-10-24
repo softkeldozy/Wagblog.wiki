@@ -33,21 +33,21 @@ The steps for running your first wagtail site from you terminal are:
 **On GNU/Linuz or MAcOS(bash)**
    Create your virtual environment
     `$ python3 -m venv mysite/env`
-
-3. Activate your environment
+   Activate your environment
     `$ source mysite/env/bin/activate`
-4. Install Wagtail
+
+3. Install Wagtail
   `$ pip install wagtail`
-5. Generate your site
+4. Generate your site
   `$ wagtail start mysite mysite`
-6. Install project dependency
+5. Install project dependency
   ` $ cd mysite`
   `$ pip install -r requirements.txt`
-7. Create the Database
+6. Create the Database
    `$ python manage.py migrate`
-8. Create an Admin user
+7. Create an Admin user
    `$ python manage.py createsuperuser`
-9. Start the Server
+8. Start the Server
    `$ python manage.py runserver`
 
 Go to the default address given on your terminal, should look like this `http://127.0.0.1:8000`.
