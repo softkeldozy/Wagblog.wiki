@@ -1,9 +1,7 @@
-
-## OUTREACHY!!
 When you heard the word Open Source for the first time what was the first thought that came to your mind? For me a few months back, it was a magical collaboration on a grand scale.
 
-It was a lot too to take in at the time, seeing how vast it was scoped and all the technicalities that gave it life.  At first, it was confusing how to go about it until a friend told me about Outreachy.  After much research about Outreachy and its involvement in Open Source,
-I discovered software development has evolved over the years. And the benefits of being a contributor are many to say. 
+## OPEN SOURCE AND OUTREACHY
+It was a lot to take in at the time, given how vast it was and all the technicalities that gave it life. It was unclear how to proceed until a friend told me about Outreachy. I discovered that software development has evolved over time after much research. And the advantages of contributing are many. 
 
 With a reputable track record, the Outreachy Internship Program has proven to be a good platform for someone looking to give Open Source a go. 
 
@@ -11,9 +9,8 @@ With a reputable track record, the Outreachy Internship Program has proven to be
 Git, GitHub, GitLab and GitBucket are very popular tools needed for anyone seeking to be part of the Open Source community. 
 
 ## USING WAGTAIL
-Setting up a Wagtail site for the first time was amazing. Wagtail provides flexibility for the customization and manipulation of components. Like any product or technology making a paradigm shift in its industry or market Wagtail is poised for greatness.
-
-The flexibility Wagtail gives is very cool, allowing for much control and customization. Best suited for projects where control and flexibility matter. Would try it out on a new Blog project I'm working on and see how it goes.
+It was incredible to set up a Wagtail site for the first time. Wagtail allows for the customization and manipulation of components.
+Wagtail's flexibility is fantastic, allowing for a great deal of control and customization. Ideal for projects requiring control and flexibility. I'd like to test it out on a new blog project I'm working on and see how it goes
 Though Designed for developers (Python and Django stacks), a new user or developer coming from a different stack can jump right in with the right guide.
 
 ## YOUR VERY FIRST WAGTAIL WEBSITE
