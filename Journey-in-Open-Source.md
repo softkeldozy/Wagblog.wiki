@@ -6,22 +6,24 @@ It was a lot to take in at the time, given how vast it was and all the technical
 With a reputable track record, the Outreachy Internship Program has proven to be a good platform for someone looking to give Open Source a go. 
 
 ## OPEN SOURCE TOOLS
-Git, GitHub, GitLab and GitBucket are very popular tools needed for anyone seeking to be part of the Open Source community. 
+Git, GitHub, GitLab, and GitBucket are top-rated tools needed for anyone seeking to be part of the Open Source community.
+Of all tools listed, I've been practicing with Git and GitHub for some time now. My first commit to a repository was for a personal web project of mine some months ago.
+I'm now putting what I've learned so far to use for an Open Source project called Wagtail, and it's been a lot of fun.
 
 ## USING WAGTAIL
 It was incredible to set up a Wagtail site for the first time. Wagtail allows for the customization and manipulation of components.
 Wagtail's flexibility is fantastic, allowing for a great deal of control and customization. Ideal for projects requiring control and flexibility. I'd like to test it out on a new blog project I'm working on and see how it goes
-Though Designed for developers (Python and Django stacks), a new user or developer coming from a different stack can jump right in with the right guide.
+Though Designed for developers (Python and Django stacks), a new user or developer from a different stack, can jump right in with the right guide.
 
 ## YOUR VERY FIRST WAGTAIL WEBSITE
 Running your first wagtail site necessitates several steps, commands, and dependencies. As part of the dependency, Wagtail supports Python versions 3.7, 3.8, 3.9, and 3.10. 
 
-For handling images and PNG files Installing the `libjpeg` and `zlib` libraries is essential before installing Wagtail. [This can be done via the Python Pillow library](https://pillow.readthedocs.io/en/latest/installation.html#external-libraries)  
+For handling images and PNG files Installing the `libjpeg` and `zlib` libraries are essential before installing Wagtail. [This can be done via the Python Pillow library](https://pillow.readthedocs.io/en/latest/installation.html#external-libraries)  
 
-The steps for running your first wagtail site from you terminal are:
+The steps for running your first wagtail site from your terminal are:
 
 **For Windows Users**
-1. Create your virtual enviroment 
+1. Create your virtual environment 
    `$ python -m venv mysite\env`
 
 2. Activate Your Virtual environment
