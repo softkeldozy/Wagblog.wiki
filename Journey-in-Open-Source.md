@@ -1,19 +1,15 @@
-When you heard the word Open Source for the first time what was the first thought that came to your mind? For me a few months back, it was a magical collaboration on a grand scale.
+The words Open Source sounded simple to the ears; a second thought, I discovered it was a different verse of its own. The most stunning part was the positive impact it has made on humanity. 
 
 ## OPEN SOURCE AND OUTREACHY
-It was a lot to take in at the time, given how vast it was and all the technicalities that gave it life. It was unclear how to proceed until a friend told me about Outreachy. I discovered that software development has evolved over time after much research. And the advantages of contributing are many. 
-
-With a reputable track record, the Outreachy Internship Program has proven to be a good platform for someone looking to give Open Source a go. 
+My first shot to open source was through Outreachy. It was a lot to take in at the time, but with the help of my mentors and colleagues, it became easy. I discovered that software development has evolved following much research. And the advantages of contributing are many.
 
 ## OPEN SOURCE TOOLS
-Git, GitHub, GitLab, and GitBucket are top-rated tools needed for anyone seeking to be part of the Open Source community.
-Of all tools listed, I've been practicing with Git and GitHub for some time now. My first commit to a repository was for a personal web project of mine some months ago.
-I'm now putting what I've learned so far to use for an Open Source project called Wagtail, and it's been a lot of fun.
+Git, GitHub, GitLab, and GitBucket are great for anyone seeking to be part of the Open Source community. Of all tools listed, I've been practicing with Git and GitHub for some time now. My first commit to a repository was for a personal web project of mine a few months ago. 
+I am contributing to a remarkable open-source project called Wagtail. I have learned so much daily, and it has been a lot of fun.
 
 ## USING WAGTAIL
-It was incredible to set up a Wagtail site for the first time. Wagtail allows for the customization and manipulation of components.
-Wagtail's flexibility is fantastic, allowing for a great deal of control and customization. Ideal for projects requiring control and flexibility. I'd like to test it out on a new blog project I'm working on and see how it goes
-Though Designed for developers (Python and Django stacks), a new user or developer from a different stack, can jump right in with the right guide.
+It was exciting to set up a Wagtail site for the first time. Wagtail allows for the customization and manipulation of components. Wagtail's flexibility is fantastic, allowing for much control and customization. 
+Wagtail is ideal for projects requiring power and flexibility. I plan to test it out on a new blog project I'm working on and will be back to tell you all my experience. Developers in Python and Django are at an edge; a new user from a different stack can jump right in with the right guide.
 
 ## YOUR VERY FIRST WAGTAIL WEBSITE
 Running your first wagtail site necessitates several steps, commands, and dependencies. As part of the dependency, Wagtail supports Python versions 3.7, 3.8, 3.9, and 3.10. 
